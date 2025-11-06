@@ -9,12 +9,15 @@
       "**/*"
     ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pokemonapp"
     },
     "android": {
+      "package": "com.pokemonapp",
       "adaptiveIcon": {
         "backgroundColor": "#ffffff"
-      }
+      },
+      "versionCode": 1
     }
   }
 }
